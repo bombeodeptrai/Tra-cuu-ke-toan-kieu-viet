@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-07T05:17:56.394Z",
+  "lastAttemptAt": "2026-12-08T09:04:55.208Z",
   "lastSuccessfulScanAt": "2026-12-05T05:17:59.386Z",
   "result": "failed",
   "scanWindowStart": "2026-12-02",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-07T05:17:56.396Z",
+      "checkedAt": "2026-12-08T09:04:55.210Z",
       "ok": false,
       "listings": [
         {
