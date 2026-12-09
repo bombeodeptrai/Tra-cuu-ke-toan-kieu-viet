@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-09",
   "documents": [
     {
       "id": "vbhn-04-2026-lamsan",
@@ -1619,6 +1619,40 @@
         "sourceLocator": "docid=220428",
         "issuer": "Chính phủ",
         "documentType": "Nghị định"
+      }
+    },
+    {
+      "id": "tt-76-2026-tt-bnnmt",
+      "number": "76/2026/TT-BNNMT",
+      "title": "Quy định Kiến trúc dữ liệu, Khung quản trị, quản lý dữ liệu và Từ điển dữ liệu lĩnh vực tài nguyên, môi trường biển và hải đảo",
+      "source": "https://vanban.chinhphu.vn/?pageid=27160&docid=220531&classid=1&typegroupid=6",
+      "acquiredAt": "2026-12-09T08:39:39.976Z",
+      "files": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/76-bnnmt.signed.pdf",
+          "localUrl": "/data/accounting-laws/tt-76-2026-tt-bnnmt-1.pdf",
+          "textUrl": "/data/accounting-laws/tt-76-2026-tt-bnnmt-1.json",
+          "bytes": 14848856,
+          "sha256": "4d444fd4dd3b1019e9bfabd13847a30768acb86d5f2320e31b2f3fb570052ac4",
+          "pages": 349,
+          "emptyPages": [],
+          "driveUrl": null,
+          "driveId": null,
+          "driveReadbackBytes": null,
+          "driveHashVerified": false,
+          "drivePending": true,
+          "lowConfidencePages": [],
+          "ocrPages": 0
+        }
+      ],
+      "layoutVerified": false,
+      "status": "extracted-all-pages",
+      "ingest": {
+        "by": "legal-crawler",
+        "sourceId": "vanban.chinhphu.vn",
+        "sourceLocator": "docid=220531",
+        "issuer": "Bộ Nông nghiệp và Môi trường",
+        "documentType": "Thông tư"
       }
     }
   ]
