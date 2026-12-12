@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-11T12:53:20.392Z",
-  "lastSuccessfulScanAt": "2026-12-11T12:53:20.392Z",
+  "lastAttemptAt": "2026-12-12T13:01:17.808Z",
+  "lastSuccessfulScanAt": "2026-12-12T13:01:17.808Z",
   "result": "review_required",
-  "scanWindowStart": "2026-12-07",
+  "scanWindowStart": "2026-12-08",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-11T12:53:20.395Z",
+      "checkedAt": "2026-12-12T13:01:17.811Z",
       "ok": true,
       "listings": [
         {
@@ -51,7 +51,7 @@
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 84,
+      "documentsInWindow": 82,
       "error": null
     }
   ],
@@ -63,7 +63,7 @@
       "issuedDate": "2026-11-30",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220442&classid=1&typegroupid=4",
       "sourceLocator": "docid=220442",
-      "firstSeenAt": "2026-12-11T12:53:20.392Z",
+      "firstSeenAt": "2026-12-12T13:01:17.808Z",
       "reason": "Trích yếu sửa đổi/liên quan văn bản đang có trong thư viện (193/2025/NĐ-CP) — cần rà soát phạm vi và cập nhật trạng thái hiệu lực"
     },
     {
@@ -72,7 +72,7 @@
       "issuedDate": "2026-11-24",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220363&classid=509",
       "sourceLocator": "docid=220363",
-      "firstSeenAt": "2026-12-11T12:53:20.392Z",
+      "firstSeenAt": "2026-12-12T13:01:17.808Z",
       "reason": "Nguồn không công bố ngày có hiệu lực"
     }
   ],
@@ -93,7 +93,6 @@
     "423/2026/NĐ-CP",
     "422/2026/NĐ-CP",
     "420/2026/NĐ-CP",
-    "417/2026/NĐ-CP",
     "154/2026/QĐ-CTUBND",
     "119/2026/QĐ-UBND",
     "180/2026/QĐ-UBND",
@@ -159,7 +158,6 @@
     "424/2026/NĐ-CP",
     "421/2026/NĐ-CP",
     "419/2026/NĐ-CP",
-    "418/2026/NĐ-CP",
     "76/2026/TT-BNNMT"
   ],
   "publishedCatalogCount": 99,
