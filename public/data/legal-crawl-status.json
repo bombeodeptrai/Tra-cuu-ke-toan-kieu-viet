@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-15T17:43:38.691Z",
-  "lastSuccessfulScanAt": "2026-12-15T17:43:38.691Z",
+  "lastAttemptAt": "2026-12-16T10:38:41.229Z",
+  "lastSuccessfulScanAt": "2026-12-16T10:38:41.229Z",
   "result": "review_required",
-  "scanWindowStart": "2026-12-11",
+  "scanWindowStart": "2026-12-12",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-15T17:43:38.694Z",
+      "checkedAt": "2026-12-16T10:38:41.231Z",
       "ok": true,
       "listings": [
         {
@@ -15,15 +15,15 @@
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=3",
           "parsed": 50,
           "inWindow": 0,
-          "oldest": "2026-08-23",
+          "oldest": "2026-11-20",
           "coverageComplete": true
         },
         {
           "key": "nghi-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=4",
           "parsed": 50,
-          "inWindow": 2,
-          "oldest": "2026-10-16",
+          "inWindow": 3,
+          "oldest": "2026-10-20",
           "coverageComplete": true
         },
         {
@@ -31,14 +31,14 @@
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5",
           "parsed": 50,
           "inWindow": 1,
-          "oldest": "2026-04-24",
+          "oldest": "2026-04-28",
           "coverageComplete": true
         },
         {
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 1,
+          "inWindow": 2,
           "oldest": "2026-11-28",
           "coverageComplete": true
         },
@@ -51,11 +51,27 @@
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 103,
+      "documentsInWindow": 105,
       "error": null
     }
   ],
-  "documentsAdded": [],
+  "documentsAdded": [
+    {
+      "id": "nd-441-2026",
+      "officialNumber": "441/2026/NĐ-CP",
+      "title": "Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CР",
+      "textStatus": "ocr-review",
+      "pages": [
+        6
+      ],
+      "driveIds": [
+        null
+      ],
+      "warnings": [
+        "Tệp 1: 6/6 trang lấy chữ bằng OCR (trung bình 92%)"
+      ]
+    }
+  ],
   "documentsPendingReview": [
     {
       "officialNumber": "429/2026/NĐ-CP",
@@ -63,7 +79,7 @@
       "issuedDate": "2026-11-30",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220442&classid=1&typegroupid=4",
       "sourceLocator": "docid=220442",
-      "firstSeenAt": "2026-12-15T17:43:38.691Z",
+      "firstSeenAt": "2026-12-16T10:38:41.229Z",
       "reason": "Trích yếu sửa đổi/liên quan văn bản đang có trong thư viện (193/2025/NĐ-CP) — cần rà soát phạm vi và cập nhật trạng thái hiệu lực"
     },
     {
@@ -72,7 +88,7 @@
       "issuedDate": "2026-12-10",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220616&classid=1&typegroupid=6",
       "sourceLocator": "docid=220616",
-      "firstSeenAt": "2026-12-15T17:43:38.691Z",
+      "firstSeenAt": "2026-12-16T10:38:41.229Z",
       "reason": "Trích yếu có \"bãi bỏ\" — cần người xác định phạm vi áp dụng"
     },
     {
@@ -110,6 +126,7 @@
     "44/2026/L-CTN",
     "43/2026/L-CTN",
     "41/2026/L-CTN",
+    "442/2026/NĐ-CP",
     "440/2026/NĐ-CP",
     "439/2026/NĐ-CP",
     "438/2026/NĐ-CP",
@@ -127,11 +144,14 @@
     "425/2026/NĐ-CP",
     "423/2026/NĐ-CP",
     "422/2026/NĐ-CP",
+    "56/2026/QĐ-TTg",
     "55/2026/QĐ-TTg",
     "154/2026/QĐ-CTUBND",
     "119/2026/QĐ-UBND",
     "180/2026/QĐ-UBND",
     "54/2026/QĐ-TTg",
+    "89/2026/TT-BXD",
+    "179/2026/TT-BTC",
     "81/2026/TT-BNNMT",
     "176/2026/TT-BTC",
     "175/2026/TT-BTC",
@@ -178,8 +198,6 @@
     "33/2026/TT-BNV",
     "76/2026/TT-BCT",
     "75/2026/TT-BCT",
-    "70/2026/TT-BNNMT",
-    "68/2026/TT-BNNMT",
     "420/NQ-CP",
     "418/NQ-CP",
     "413/NQ-CP"
@@ -189,7 +207,7 @@
     "421/2026/NĐ-CP",
     "76/2026/TT-BNNMT"
   ],
-  "publishedCatalogCount": 99,
+  "publishedCatalogCount": 100,
   "drivePending": [
     {
       "id": "nd-419-2026",
@@ -225,10 +243,15 @@
       "id": "tt-76-2026-tt-bnnmt",
       "officialNumber": "76/2026/TT-BNNMT",
       "file": "/data/accounting-laws/tt-76-2026-tt-bnnmt-1.pdf"
+    },
+    {
+      "id": "nd-441-2026",
+      "officialNumber": "441/2026/NĐ-CP",
+      "file": "/data/accounting-laws/nd-441-2026-1.pdf"
     }
   ],
   "warnings": [
-    "7 tệp PDF đã đăng website nhưng chưa lưu Google Drive — cấu hình secret GDRIVE_SERVICE_ACCOUNT_JSON, GDRIVE_FOLDER_ID để crawler tự bù"
+    "8 tệp PDF đã đăng website nhưng chưa lưu Google Drive — cấu hình secret GDRIVE_SERVICE_ACCOUNT_JSON, GDRIVE_FOLDER_ID để crawler tự bù"
   ],
   "errors": []
 }

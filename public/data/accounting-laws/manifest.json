@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-16",
   "documents": [
     {
       "id": "vbhn-04-2026-lamsan",
@@ -1653,6 +1653,41 @@
         "sourceLocator": "docid=220531",
         "issuer": "Bộ Nông nghiệp và Môi trường",
         "documentType": "Thông tư"
+      }
+    },
+    {
+      "id": "nd-441-2026",
+      "number": "441/2026/NĐ-CP",
+      "title": "Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CР",
+      "source": "https://vanban.chinhphu.vn/?pageid=27160&docid=220682&classid=1&typegroupid=4",
+      "acquiredAt": "2026-12-16T10:38:41.229Z",
+      "files": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/441_2026_ndcp_14122026-signed.signed.pdf",
+          "localUrl": "/data/accounting-laws/nd-441-2026-1.pdf",
+          "textUrl": "/data/accounting-laws/nd-441-2026-1.json",
+          "bytes": 3088187,
+          "sha256": "bf63a61ea981c89170c1ae658b56bdadab5b79ccecda40fec18e42a043689269",
+          "pages": 6,
+          "emptyPages": [],
+          "driveUrl": null,
+          "driveId": null,
+          "driveReadbackBytes": null,
+          "driveHashVerified": false,
+          "drivePending": true,
+          "lowConfidencePages": [],
+          "ocrPages": 6,
+          "meanOcrConfidence": 92
+        }
+      ],
+      "layoutVerified": false,
+      "status": "extracted-all-pages",
+      "ingest": {
+        "by": "legal-crawler",
+        "sourceId": "vanban.chinhphu.vn",
+        "sourceLocator": "docid=220682",
+        "issuer": "Chính phủ",
+        "documentType": "Nghị định"
       }
     }
   ]

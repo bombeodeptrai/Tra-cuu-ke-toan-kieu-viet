@@ -1795,5 +1795,29 @@ export const INITIAL_DECREES: Decree[] = [
         "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/76-bnnmt.signed.pdf"
       }
     ]
+  },
+  {
+    "id": "nd-441-2026",
+    "number": "441/2026/NĐ-CP",
+    "decree_number": "441/2026/NĐ-CP",
+    "title": "Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CР",
+    "category": "nghi-dinh",
+    "issued_date": "2026-12-14",
+    "effective_date": "2026-12-14",
+    "status": "active",
+    "text_status": "ocr-review",
+    "text_status_note": "Tự động nhập từ vanban.chinhphu.vn. Toàn văn tạo tự động bằng OCR tiếng Việt từ PDF gốc (văn bản chính 6/6 trang; văn bản chính: 6 trang OCR, trung bình 92%). Chưa có người đối chiếu — số liệu, điều khoản và dấu có thể sai; luôn đối chiếu PDF gốc trước khi viện dẫn. Trạng thái hiệu lực lấy theo ngày có hiệu lực tại nguồn chính thức; chưa rà soát văn bản sửa đổi/thay thế. Bản lưu Google Drive: đang chờ (chưa cấu hình secret Drive).",
+    "summary": "Trích yếu theo nguồn chính thức: Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CР",
+    "content_url": "/data/content/nd-441-2026.md",
+    "pdf_url": "/data/accounting-laws/nd-441-2026-1.pdf",
+    "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220682&classid=1&typegroupid=4",
+    "free_download_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220682&classid=1&typegroupid=4",
+    "pdf_attachments": [
+      {
+        "label": "441/2026/NĐ-CP — PDF gốc",
+        "pdf_url": "/data/accounting-laws/nd-441-2026-1.pdf",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/441_2026_ndcp_14122026-signed.signed.pdf"
+      }
+    ]
   }
 ];
