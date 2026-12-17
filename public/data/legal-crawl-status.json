@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-16T10:38:41.229Z",
-  "lastSuccessfulScanAt": "2026-12-16T10:38:41.229Z",
+  "lastAttemptAt": "2026-12-17T03:58:00.361Z",
+  "lastSuccessfulScanAt": "2026-12-17T03:58:00.361Z",
   "result": "review_required",
-  "scanWindowStart": "2026-12-12",
+  "scanWindowStart": "2026-12-13",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-16T10:38:41.231Z",
+      "checkedAt": "2026-12-17T03:58:00.364Z",
       "ok": true,
       "listings": [
         {
@@ -38,7 +38,7 @@
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 2,
+          "inWindow": 1,
           "oldest": "2026-11-28",
           "coverageComplete": true
         },
@@ -55,23 +55,7 @@
       "error": null
     }
   ],
-  "documentsAdded": [
-    {
-      "id": "nd-441-2026",
-      "officialNumber": "441/2026/NĐ-CP",
-      "title": "Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CР",
-      "textStatus": "ocr-review",
-      "pages": [
-        6
-      ],
-      "driveIds": [
-        null
-      ],
-      "warnings": [
-        "Tệp 1: 6/6 trang lấy chữ bằng OCR (trung bình 92%)"
-      ]
-    }
-  ],
+  "documentsAdded": [],
   "documentsPendingReview": [
     {
       "officialNumber": "429/2026/NĐ-CP",
@@ -79,7 +63,7 @@
       "issuedDate": "2026-11-30",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220442&classid=1&typegroupid=4",
       "sourceLocator": "docid=220442",
-      "firstSeenAt": "2026-12-16T10:38:41.229Z",
+      "firstSeenAt": "2026-12-17T03:58:00.361Z",
       "reason": "Trích yếu sửa đổi/liên quan văn bản đang có trong thư viện (193/2025/NĐ-CP) — cần rà soát phạm vi và cập nhật trạng thái hiệu lực"
     },
     {
@@ -88,7 +72,7 @@
       "issuedDate": "2026-12-10",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220616&classid=1&typegroupid=6",
       "sourceLocator": "docid=220616",
-      "firstSeenAt": "2026-12-16T10:38:41.229Z",
+      "firstSeenAt": "2026-12-17T03:58:00.361Z",
       "reason": "Trích yếu có \"bãi bỏ\" — cần người xác định phạm vi áp dụng"
     },
     {
@@ -203,6 +187,7 @@
     "413/NQ-CP"
   ],
   "alreadyInCatalog": [
+    "441/2026/NĐ-CP",
     "424/2026/NĐ-CP",
     "421/2026/NĐ-CP",
     "76/2026/TT-BNNMT"
