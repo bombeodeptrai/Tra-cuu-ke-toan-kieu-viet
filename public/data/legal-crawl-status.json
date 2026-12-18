@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-17T03:58:00.361Z",
-  "lastSuccessfulScanAt": "2026-12-17T03:58:00.361Z",
+  "lastAttemptAt": "2026-12-18T03:17:02.401Z",
+  "lastSuccessfulScanAt": "2026-12-18T03:17:02.401Z",
   "result": "review_required",
-  "scanWindowStart": "2026-12-13",
+  "scanWindowStart": "2026-12-14",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-17T03:58:00.364Z",
+      "checkedAt": "2026-12-18T03:17:02.403Z",
       "ok": true,
       "listings": [
         {
@@ -15,14 +15,14 @@
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=3",
           "parsed": 50,
           "inWindow": 0,
-          "oldest": "2026-11-20",
+          "oldest": "2026-11-21",
           "coverageComplete": true
         },
         {
           "key": "nghi-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=4",
           "parsed": 50,
-          "inWindow": 3,
+          "inWindow": 2,
           "oldest": "2026-10-20",
           "coverageComplete": true
         },
@@ -30,28 +30,28 @@
           "key": "quyet-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5",
           "parsed": 50,
-          "inWindow": 1,
-          "oldest": "2026-04-28",
+          "inWindow": 2,
+          "oldest": "2026-04-30",
           "coverageComplete": true
         },
         {
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 1,
-          "oldest": "2026-11-28",
+          "inWindow": 3,
+          "oldest": "2026-11-29",
           "coverageComplete": true
         },
         {
           "key": "nghi-quyet-cp",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1",
           "parsed": 50,
-          "inWindow": 0,
-          "oldest": "2026-08-14",
+          "inWindow": 1,
+          "oldest": "2026-08-17",
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 105,
+      "documentsInWindow": 104,
       "error": null
     }
   ],
@@ -63,8 +63,26 @@
       "issuedDate": "2026-11-30",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220442&classid=1&typegroupid=4",
       "sourceLocator": "docid=220442",
-      "firstSeenAt": "2026-12-17T03:58:00.361Z",
+      "firstSeenAt": "2026-12-18T03:17:02.401Z",
       "reason": "Trích yếu sửa đổi/liên quan văn bản đang có trong thư viện (193/2025/NĐ-CP) — cần rà soát phạm vi và cập nhật trạng thái hiệu lực"
+    },
+    {
+      "officialNumber": "109/2026/QĐ-UBND",
+      "title": "Ban hành Quy định một số nội dung về quản lý hoạt động xây dựng, quản lý chi phí đầu tư xây dựng, quản lý vật liệu xây dựng, quản lý năng lực hoạt động xây dựng, quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng trên địa bàn thành phố Hải Phòng",
+      "issuedDate": "2026-12-15",
+      "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220716&classid=1&typegroupid=5",
+      "sourceLocator": "docid=220716",
+      "firstSeenAt": "2026-12-18T03:17:02.401Z",
+      "reason": "Cơ quan ban hành \"UBND TP Hải Phòng\" ngoài danh sách theo dõi"
+    },
+    {
+      "officialNumber": "81/2026/TT-BCT",
+      "title": "Quy định về đào tạo, cấp chứng chỉ quản lý năng lượng và kiểm toán viên năng lượng",
+      "issuedDate": "2026-12-15",
+      "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220704&classid=1&typegroupid=6",
+      "sourceLocator": "docid=220704",
+      "firstSeenAt": "2026-12-18T03:17:02.401Z",
+      "reason": "Cơ quan ban hành \"Bộ Công thương\" ngoài danh sách theo dõi"
     },
     {
       "officialNumber": "177/2026/TT-BTC",
@@ -72,7 +90,7 @@
       "issuedDate": "2026-12-10",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220616&classid=1&typegroupid=6",
       "sourceLocator": "docid=220616",
-      "firstSeenAt": "2026-12-17T03:58:00.361Z",
+      "firstSeenAt": "2026-12-18T03:17:02.401Z",
       "reason": "Trích yếu có \"bãi bỏ\" — cần người xác định phạm vi áp dụng"
     },
     {
@@ -126,14 +144,13 @@
     "427/2026/NĐ-CP",
     "426/2026/NĐ-CP",
     "425/2026/NĐ-CP",
-    "423/2026/NĐ-CP",
-    "422/2026/NĐ-CP",
     "56/2026/QĐ-TTg",
     "55/2026/QĐ-TTg",
     "154/2026/QĐ-CTUBND",
     "119/2026/QĐ-UBND",
     "180/2026/QĐ-UBND",
     "54/2026/QĐ-TTg",
+    "35/2026/TT-BNV",
     "89/2026/TT-BXD",
     "179/2026/TT-BTC",
     "81/2026/TT-BNNMT",
@@ -142,6 +159,7 @@
     "88/2026/TT-BXD",
     "59/2026/TT-NHNN",
     "221/2026/TT-BQP",
+    "80/2026/TT-BNNMT",
     "29/2026/TT-BVHTTDL",
     "21/2026/TT-BTP",
     "87/2026/TT-BXD",
@@ -174,14 +192,12 @@
     "58/2026/TT-NHNN",
     "57/2026/TT-BYT",
     "56/2026/TT-BYT",
-    "55/2026/TT-BYT",
     "54/2026/TT-BYT",
     "53/2026/TT-BYT",
     "52/2026/TT-BYT",
     "51/2026/TT-BYT",
     "33/2026/TT-BNV",
-    "76/2026/TT-BCT",
-    "75/2026/TT-BCT",
+    "49/2026/NQ-CP",
     "420/NQ-CP",
     "418/NQ-CP",
     "413/NQ-CP"
@@ -189,7 +205,6 @@
   "alreadyInCatalog": [
     "441/2026/NĐ-CP",
     "424/2026/NĐ-CP",
-    "421/2026/NĐ-CP",
     "76/2026/TT-BNNMT"
   ],
   "publishedCatalogCount": 100,
