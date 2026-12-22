@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-21T03:13:06.006Z",
-  "lastSuccessfulScanAt": "2026-12-21T03:13:06.006Z",
+  "lastAttemptAt": "2026-12-22T04:55:18.095Z",
+  "lastSuccessfulScanAt": "2026-12-22T04:55:18.095Z",
   "result": "review_required",
-  "scanWindowStart": "2026-12-17",
+  "scanWindowStart": "2026-12-18",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-21T03:13:06.008Z",
+      "checkedAt": "2026-12-22T04:55:18.096Z",
       "ok": true,
       "listings": [
         {
@@ -22,24 +22,24 @@
           "key": "nghi-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=4",
           "parsed": 50,
-          "inWindow": 0,
-          "oldest": "2026-10-20",
+          "inWindow": 2,
+          "oldest": "2026-10-23",
           "coverageComplete": true
         },
         {
           "key": "quyet-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5",
           "parsed": 50,
-          "inWindow": 0,
-          "oldest": "2026-05-01",
+          "inWindow": 1,
+          "oldest": "2026-05-15",
           "coverageComplete": true
         },
         {
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 1,
-          "oldest": "2026-11-29",
+          "inWindow": 10,
+          "oldest": "2026-11-30",
           "coverageComplete": true
         },
         {
@@ -51,28 +51,35 @@
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 97,
+      "documentsInWindow": 81,
       "error": null
     }
   ],
-  "documentsAdded": [],
-  "documentsPendingReview": [
+  "documentsAdded": [
     {
-      "officialNumber": "429/2026/NĐ-CP",
-      "title": "Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng, được sửa đổi, bổ sung bởi Nghị định số 109/2025/NĐ-CP, Nghị định số 193/2025/NĐ-CP, Nghị định số 35/2026/NĐ-CP và Nghị định số 354/2026/NĐ-CP",
-      "issuedDate": "2026-11-30",
-      "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220442&classid=1&typegroupid=4",
-      "sourceLocator": "docid=220442",
-      "firstSeenAt": "2026-12-21T03:13:06.006Z",
-      "reason": "Trích yếu sửa đổi/liên quan văn bản đang có trong thư viện (193/2025/NĐ-CP) — cần rà soát phạm vi và cập nhật trạng thái hiệu lực"
-    },
+      "id": "tt-180-2026-tt-btc",
+      "officialNumber": "180/2026/TT-BTC",
+      "title": "Sửa đổi, bổ sung một số điều của Thông tư số 42/2020/TT-BTC ngày 22 tháng 5 năm 2020 của Bộ trưởng Bộ Tài chính quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+      "textStatus": "ocr-review",
+      "pages": [
+        20
+      ],
+      "driveIds": [
+        null
+      ],
+      "warnings": [
+        "Tệp 1: 20/20 trang lấy chữ bằng OCR (trung bình 87%); trang dưới 80%: 4, 5"
+      ]
+    }
+  ],
+  "documentsPendingReview": [
     {
       "officialNumber": "109/2026/QĐ-UBND",
       "title": "Ban hành Quy định một số nội dung về quản lý hoạt động xây dựng, quản lý chi phí đầu tư xây dựng, quản lý vật liệu xây dựng, quản lý năng lực hoạt động xây dựng, quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng trên địa bàn thành phố Hải Phòng",
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220716&classid=1&typegroupid=5",
       "sourceLocator": "docid=220716",
-      "firstSeenAt": "2026-12-21T03:13:06.006Z",
+      "firstSeenAt": "2026-12-22T04:55:18.095Z",
       "reason": "Cơ quan ban hành \"UBND TP Hải Phòng\" ngoài danh sách theo dõi"
     },
     {
@@ -81,7 +88,7 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220704&classid=1&typegroupid=6",
       "sourceLocator": "docid=220704",
-      "firstSeenAt": "2026-12-21T03:13:06.006Z",
+      "firstSeenAt": "2026-12-22T04:55:18.095Z",
       "reason": "Cơ quan ban hành \"Bộ Công thương\" ngoài danh sách theo dõi"
     },
     {
@@ -90,8 +97,17 @@
       "issuedDate": "2026-12-10",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220616&classid=1&typegroupid=6",
       "sourceLocator": "docid=220616",
-      "firstSeenAt": "2026-12-21T03:13:06.006Z",
+      "firstSeenAt": "2026-12-22T04:55:18.095Z",
       "reason": "Trích yếu có \"bãi bỏ\" — cần người xác định phạm vi áp dụng"
+    },
+    {
+      "officialNumber": "429/2026/NĐ-CP",
+      "title": "Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng, được sửa đổi, bổ sung bởi Nghị định số 109/2025/NĐ-CP, Nghị định số 193/2025/NĐ-CP, Nghị định số 35/2026/NĐ-CP và Nghị định số 354/2026/NĐ-CP",
+      "issuedDate": "2026-11-30",
+      "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220442&classid=1&typegroupid=4",
+      "sourceLocator": "docid=220442",
+      "firstSeenAt": "2026-12-21T03:13:06.006Z",
+      "reason": "Trích yếu sửa đổi/liên quan văn bản đang có trong thư viện (193/2025/NĐ-CP) — cần rà soát phạm vi và cập nhật trạng thái hiệu lực"
     },
     {
       "officialNumber": "406/NQ-CP",
@@ -128,6 +144,8 @@
     "44/2026/L-CTN",
     "43/2026/L-CTN",
     "41/2026/L-CTN",
+    "447/2026/NĐ-CP",
+    "445/2026/NĐ-CP",
     "443/2026/NĐ-CP",
     "442/2026/NĐ-CP",
     "440/2026/NĐ-CP",
@@ -139,16 +157,23 @@
     "434/2026/NĐ-CР",
     "433/2026/NĐ-CP",
     "432/2026/NĐ-CР",
-    "431/2026/NĐ-CP",
-    "430/2026/NĐ-CР",
-    "428/2026/NĐ-CP",
-    "427/2026/NĐ-CP",
+    "57/2026/QĐ-TTg",
     "56/2026/QĐ-TTg",
     "94/2026/QĐ-UBND",
     "55/2026/QĐ-TTg",
     "154/2026/QĐ-CTUBND",
     "119/2026/QĐ-UBND",
+    "89/2026/TT-BNNMT",
+    "88/2026/TT-BNNMT",
+    "87/2026/TT-BNNMT",
+    "22/2026/TT-BTP",
+    "231/2026/TT-BQP",
+    "181/2026/TT-BTC",
+    "86/2026/TT-BNNMT",
+    "83/2026/TT-BNNMT",
+    "75/2026/TT-BKHCN",
     "82/2026/TT-BNNMT",
+    "60/2026/TT-NHNN",
     "35/2026/TT-BNV",
     "89/2026/TT-BXD",
     "179/2026/TT-BTC",
@@ -163,44 +188,19 @@
     "21/2026/TT-BTP",
     "87/2026/TT-BXD",
     "86/2026/TT-BXD",
+    "20/2026/TT-BTP",
     "216/2026/TT-BQP",
     "74/2026/TT-BKHCN",
-    "174/2026/TT-BTC",
-    "172/2026/TT-BTC",
-    "171/2026/TT-BTC",
-    "170/2026/TT-BTC",
-    "106/2026/TT-BGDĐT",
-    "105/2026/TT-BGDĐT",
-    "104/2026/TT-BGDĐT",
-    "103/2026/TT-BGDĐT",
-    "102/2026/TT-BGDĐT",
-    "99/2026/TT-BGDĐT",
-    "85/2026/TT-BXD",
-    "80/2026/TT-BCT",
-    "78/2026/TT-BCT",
-    "77/2026/TT-BCT",
-    "75/2026/TT-BNNMT",
-    "74/2026/TT-BNNMT",
-    "73/2026/TT-BKHCN",
-    "73/2026/TT-BNNMT",
-    "72/2026/TT-BKHCN",
-    "71/2026/TT-BNNMT",
-    "60/2026/TT-BYT",
-    "59/2026/TT-BYT",
-    "58/2026/TT-BYT",
-    "58/2026/TT-NHNN",
-    "57/2026/TT-BYT",
-    "56/2026/TT-BYT",
+    "79/2026/TT-BNNMT",
     "49/2026/NQ-CP",
     "420/NQ-CP",
     "418/NQ-CP",
     "413/NQ-CP"
   ],
   "alreadyInCatalog": [
-    "441/2026/NĐ-CP",
-    "76/2026/TT-BNNMT"
+    "441/2026/NĐ-CP"
   ],
-  "publishedCatalogCount": 100,
+  "publishedCatalogCount": 101,
   "drivePending": [
     {
       "id": "nd-419-2026",
@@ -241,10 +241,15 @@
       "id": "nd-441-2026",
       "officialNumber": "441/2026/NĐ-CP",
       "file": "/data/accounting-laws/nd-441-2026-1.pdf"
+    },
+    {
+      "id": "tt-180-2026-tt-btc",
+      "officialNumber": "180/2026/TT-BTC",
+      "file": "/data/accounting-laws/tt-180-2026-tt-btc-1.pdf"
     }
   ],
   "warnings": [
-    "8 tệp PDF đã đăng website nhưng chưa lưu Google Drive — cấu hình secret GDRIVE_SERVICE_ACCOUNT_JSON, GDRIVE_FOLDER_ID để crawler tự bù"
+    "9 tệp PDF đã đăng website nhưng chưa lưu Google Drive — cấu hình secret GDRIVE_SERVICE_ACCOUNT_JSON, GDRIVE_FOLDER_ID để crawler tự bù"
   ],
   "errors": []
 }

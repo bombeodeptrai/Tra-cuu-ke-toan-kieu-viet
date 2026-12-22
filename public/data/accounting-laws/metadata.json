@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-22",
   "documents": {
     "nd-20-2025": {
       "source": "https://vanban.chinhphu.vn/?pageid=27160&docid=212716",
@@ -300,6 +300,13 @@
       "issuedDate": "2026-12-14",
       "effectiveDate": "2026-12-14",
       "checkedAt": "2026-12-16T10:38:41.229Z",
+      "error": ""
+    },
+    "tt-180-2026-tt-btc": {
+      "source": "https://vanban.chinhphu.vn/?pageid=27160&docid=220742&classid=1&typegroupid=6",
+      "issuedDate": "2026-12-18",
+      "effectiveDate": "2027-03-01",
+      "checkedAt": "2026-12-22T04:55:18.095Z",
       "error": ""
     }
   }

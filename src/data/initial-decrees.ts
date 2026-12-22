@@ -1819,5 +1819,29 @@ export const INITIAL_DECREES: Decree[] = [
         "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/441_2026_ndcp_14122026-signed.signed.pdf"
       }
     ]
+  },
+  {
+    "id": "tt-180-2026-tt-btc",
+    "number": "180/2026/TT-BTC",
+    "decree_number": "180/2026/TT-BTC",
+    "title": "Sửa đổi, bổ sung một số điều của Thông tư số 42/2020/TT-BTC ngày 22 tháng 5 năm 2020 của Bộ trưởng Bộ Tài chính quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+    "category": "thong-tu",
+    "issued_date": "2026-12-18",
+    "effective_date": "2027-03-01",
+    "status": "upcoming",
+    "text_status": "ocr-review",
+    "text_status_note": "Tự động nhập từ vanban.chinhphu.vn. Toàn văn tạo tự động bằng OCR tiếng Việt từ PDF gốc (văn bản chính 20/20 trang; văn bản chính: 20 trang OCR, trung bình 87%, dưới 80% ở trang 4, 5). Chưa có người đối chiếu — số liệu, điều khoản và dấu có thể sai; luôn đối chiếu PDF gốc trước khi viện dẫn. Trạng thái hiệu lực lấy theo ngày có hiệu lực tại nguồn chính thức; chưa rà soát văn bản sửa đổi/thay thế. Bản lưu Google Drive: đang chờ (chưa cấu hình secret Drive).",
+    "summary": "Trích yếu theo nguồn chính thức: Sửa đổi, bổ sung một số điều của Thông tư số 42/2020/TT-BTC ngày 22 tháng 5 năm 2020 của Bộ trưởng Bộ Tài chính quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+    "content_url": "/data/content/tt-180-2026-tt-btc.md",
+    "pdf_url": "/data/accounting-laws/tt-180-2026-tt-btc-1.pdf",
+    "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220742&classid=1&typegroupid=6",
+    "free_download_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220742&classid=1&typegroupid=6",
+    "pdf_attachments": [
+      {
+        "label": "180/2026/TT-BTC — PDF gốc",
+        "pdf_url": "/data/accounting-laws/tt-180-2026-tt-btc-1.pdf",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/180-btc.signed.pdf"
+      }
+    ]
   }
 ];
