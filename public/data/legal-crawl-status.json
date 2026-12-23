@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-22T04:55:18.095Z",
-  "lastSuccessfulScanAt": "2026-12-22T04:55:18.095Z",
+  "lastAttemptAt": "2026-12-23T04:05:01.358Z",
+  "lastSuccessfulScanAt": "2026-12-23T04:05:01.358Z",
   "result": "review_required",
-  "scanWindowStart": "2026-12-18",
+  "scanWindowStart": "2026-12-19",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-22T04:55:18.096Z",
+      "checkedAt": "2026-12-23T04:05:01.360Z",
       "ok": true,
       "listings": [
         {
@@ -22,23 +22,23 @@
           "key": "nghi-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=4",
           "parsed": 50,
-          "inWindow": 2,
-          "oldest": "2026-10-23",
+          "inWindow": 0,
+          "oldest": "2026-10-26",
           "coverageComplete": true
         },
         {
           "key": "quyet-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5",
           "parsed": 50,
-          "inWindow": 1,
-          "oldest": "2026-05-15",
+          "inWindow": 4,
+          "oldest": "2026-05-22",
           "coverageComplete": true
         },
         {
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 10,
+          "inWindow": 4,
           "oldest": "2026-11-30",
           "coverageComplete": true
         },
@@ -51,27 +51,11 @@
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 81,
+      "documentsInWindow": 85,
       "error": null
     }
   ],
-  "documentsAdded": [
-    {
-      "id": "tt-180-2026-tt-btc",
-      "officialNumber": "180/2026/TT-BTC",
-      "title": "Sửa đổi, bổ sung một số điều của Thông tư số 42/2020/TT-BTC ngày 22 tháng 5 năm 2020 của Bộ trưởng Bộ Tài chính quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
-      "textStatus": "ocr-review",
-      "pages": [
-        20
-      ],
-      "driveIds": [
-        null
-      ],
-      "warnings": [
-        "Tệp 1: 20/20 trang lấy chữ bằng OCR (trung bình 87%); trang dưới 80%: 4, 5"
-      ]
-    }
-  ],
+  "documentsAdded": [],
   "documentsPendingReview": [
     {
       "officialNumber": "109/2026/QĐ-UBND",
@@ -79,7 +63,7 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220716&classid=1&typegroupid=5",
       "sourceLocator": "docid=220716",
-      "firstSeenAt": "2026-12-22T04:55:18.095Z",
+      "firstSeenAt": "2026-12-23T04:05:01.358Z",
       "reason": "Cơ quan ban hành \"UBND TP Hải Phòng\" ngoài danh sách theo dõi"
     },
     {
@@ -88,7 +72,7 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220704&classid=1&typegroupid=6",
       "sourceLocator": "docid=220704",
-      "firstSeenAt": "2026-12-22T04:55:18.095Z",
+      "firstSeenAt": "2026-12-23T04:05:01.358Z",
       "reason": "Cơ quan ban hành \"Bộ Công thương\" ngoài danh sách theo dõi"
     },
     {
@@ -97,7 +81,7 @@
       "issuedDate": "2026-12-10",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220616&classid=1&typegroupid=6",
       "sourceLocator": "docid=220616",
-      "firstSeenAt": "2026-12-22T04:55:18.095Z",
+      "firstSeenAt": "2026-12-23T04:05:01.358Z",
       "reason": "Trích yếu có \"bãi bỏ\" — cần người xác định phạm vi áp dụng"
     },
     {
@@ -146,6 +130,7 @@
     "41/2026/L-CTN",
     "447/2026/NĐ-CP",
     "445/2026/NĐ-CP",
+    "444/2026/NĐ-CP",
     "443/2026/NĐ-CP",
     "442/2026/NĐ-CP",
     "440/2026/NĐ-CP",
@@ -156,20 +141,25 @@
     "435/2026/NĐ-CP",
     "434/2026/NĐ-CР",
     "433/2026/NĐ-CP",
-    "432/2026/NĐ-CР",
+    "172/2026/QĐ-UBND",
+    "113/2026/QĐ-UBND",
+    "97/2026/QĐ-UBND",
     "57/2026/QĐ-TTg",
     "56/2026/QĐ-TTg",
     "94/2026/QĐ-UBND",
     "55/2026/QĐ-TTg",
-    "154/2026/QĐ-CTUBND",
-    "119/2026/QĐ-UBND",
     "89/2026/TT-BNNMT",
     "88/2026/TT-BNNMT",
     "87/2026/TT-BNNMT",
     "22/2026/TT-BTP",
     "231/2026/TT-BQP",
     "181/2026/TT-BTC",
+    "112/2026/TT-BGDĐT",
+    "111/2026/TT-BGDĐT",
+    "108/2026/TT-BGDĐT",
     "86/2026/TT-BNNMT",
+    "85/2026/TT-BNNMT",
+    "84/2026/TT-BNNMT",
     "83/2026/TT-BNNMT",
     "75/2026/TT-BKHCN",
     "82/2026/TT-BNNMT",
@@ -191,14 +181,13 @@
     "20/2026/TT-BTP",
     "216/2026/TT-BQP",
     "74/2026/TT-BKHCN",
-    "79/2026/TT-BNNMT",
     "49/2026/NQ-CP",
     "420/NQ-CP",
-    "418/NQ-CP",
-    "413/NQ-CP"
+    "418/NQ-CP"
   ],
   "alreadyInCatalog": [
-    "441/2026/NĐ-CP"
+    "441/2026/NĐ-CP",
+    "180/2026/TT-BTC"
   ],
   "publishedCatalogCount": 101,
   "drivePending": [
