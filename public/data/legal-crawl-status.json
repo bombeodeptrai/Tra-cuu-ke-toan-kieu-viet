@@ -1,20 +1,22 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-24T04:12:27.987Z",
-  "lastSuccessfulScanAt": "2026-12-23T04:05:01.358Z",
-  "result": "failed",
+  "lastAttemptAt": "2026-12-25T03:55:41.022Z",
+  "lastSuccessfulScanAt": "2026-12-25T03:55:41.022Z",
+  "result": "review_required",
   "scanWindowStart": "2026-12-20",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-24T04:12:27.991Z",
-      "ok": false,
+      "checkedAt": "2026-12-25T03:55:41.025Z",
+      "ok": true,
       "listings": [
         {
           "key": "luat",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=3",
-          "parsed": 0,
-          "error": "Hết thời gian chờ https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=3"
+          "parsed": 50,
+          "inWindow": 0,
+          "oldest": "2026-11-21",
+          "coverageComplete": true
         },
         {
           "key": "nghi-dinh",
@@ -27,29 +29,49 @@
         {
           "key": "quyet-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5",
-          "parsed": 0,
-          "error": "Hết thời gian chờ https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5"
+          "parsed": 50,
+          "inWindow": 3,
+          "oldest": "2026-05-22",
+          "coverageComplete": true
         },
         {
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 12,
-          "oldest": "2026-11-30",
+          "inWindow": 21,
+          "oldest": "2026-12-08",
           "coverageComplete": true
         },
         {
           "key": "nghi-quyet-cp",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1",
-          "parsed": 0,
-          "error": "Hết thời gian chờ https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1"
+          "parsed": 50,
+          "inWindow": 2,
+          "oldest": "2026-08-19",
+          "coverageComplete": true
         }
       ],
-      "documentsInWindow": 64,
-      "error": "Luật - Pháp lệnh: Hết thời gian chờ https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=3 | Quyết định QPPL: Hết thời gian chờ https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5 | Nghị quyết của Chính phủ: Hết thời gian chờ https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1"
+      "documentsInWindow": 82,
+      "error": null
     }
   ],
-  "documentsAdded": [],
+  "documentsAdded": [
+    {
+      "id": "nd-448-2026",
+      "officialNumber": "448/2026/NĐ-CP",
+      "title": "Sửa đổi, bổ sung một số điều của Nghị định số 26/2023/NĐ-CP của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan, được sửa đổi, bổ sung bởi Nghị định số 21/2025/NĐ-СР, Nghị định số 199/2025/NĐ-CP và Nghị định số 201/2026/NĐ-СР",
+      "textStatus": "ocr-review",
+      "pages": [
+        74
+      ],
+      "driveIds": [
+        null
+      ],
+      "warnings": [
+        "Tệp 1: 74/74 trang lấy chữ bằng OCR (trung bình 88.3%); trang dưới 80%: 30, 31, 44, 53, 55, 62, 64, 67, 69, 71, 73"
+      ]
+    }
+  ],
   "documentsPendingReview": [
     {
       "officialNumber": "109/2026/QĐ-UBND",
@@ -57,7 +79,7 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220716&classid=1&typegroupid=5",
       "sourceLocator": "docid=220716",
-      "firstSeenAt": "2026-12-23T04:05:01.358Z",
+      "firstSeenAt": "2026-12-25T03:55:41.022Z",
       "reason": "Cơ quan ban hành \"UBND TP Hải Phòng\" ngoài danh sách theo dõi"
     },
     {
@@ -66,7 +88,7 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220704&classid=1&typegroupid=6",
       "sourceLocator": "docid=220704",
-      "firstSeenAt": "2026-12-23T04:05:01.358Z",
+      "firstSeenAt": "2026-12-25T03:55:41.022Z",
       "reason": "Cơ quan ban hành \"Bộ Công thương\" ngoài danh sách theo dõi"
     },
     {
@@ -75,7 +97,7 @@
       "issuedDate": "2026-12-10",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220616&classid=1&typegroupid=6",
       "sourceLocator": "docid=220616",
-      "firstSeenAt": "2026-12-23T04:05:01.358Z",
+      "firstSeenAt": "2026-12-25T03:55:41.022Z",
       "reason": "Trích yếu có \"bãi bỏ\" — cần người xác định phạm vi áp dụng"
     },
     {
@@ -97,9 +119,89 @@
       "reason": "Nguồn không công bố ngày có hiệu lực"
     }
   ],
-  "ignoredOutOfScope": [],
-  "alreadyInCatalog": [],
-  "publishedCatalogCount": 101,
+  "ignoredOutOfScope": [
+    "452/2026/NĐ-CP",
+    "451/2026/NĐ-CP",
+    "450/2026/NĐ-CP",
+    "449/2026/NĐ-CP",
+    "447/2026/NĐ-CP",
+    "446/2026/NĐ-CP",
+    "445/2026/NĐ-CP",
+    "444/2026/NĐ-CP",
+    "443/2026/NĐ-CP",
+    "442/2026/NĐ-CP",
+    "440/2026/NĐ-CP",
+    "439/2026/NĐ-CP",
+    "438/2026/NĐ-CP",
+    "437/2026/NĐ-CP",
+    "436/2026/NĐ-CР",
+    "435/2026/NĐ-CP",
+    "434/2026/NĐ-CР",
+    "172/2026/QĐ-UBND",
+    "113/2026/QĐ-UBND",
+    "97/2026/QĐ-UBND",
+    "57/2026/QĐ-TTg",
+    "56/2026/QĐ-TTg",
+    "94/2026/QĐ-UBND",
+    "55/2026/QĐ-TTg",
+    "117/2026/TT-BGDĐT",
+    "63/2026/TT-BYT",
+    "184/2026/TT-BTC",
+    "183/2026/TT-BTC",
+    "77/2026/TT-BKHCN",
+    "62/2026/TT-NHNN",
+    "16/2026/TT-BNG",
+    "194/2026/TT-BCA",
+    "116/2026/TT-BGDĐT",
+    "115/2026/TT-BGDĐT",
+    "114/2026/TT-BGDĐT",
+    "113/2026/TT-BGDĐT",
+    "91/2026/TT-BXD",
+    "76/2026/TT-BKHCN",
+    "182/2026/TT-BTC",
+    "89/2026/TT-BNNMT",
+    "88/2026/TT-BNNMT",
+    "87/2026/TT-BNNMT",
+    "61/2026/TT-NHNN",
+    "15/2026/TT-BNG",
+    "22/2026/TT-BTP",
+    "231/2026/TT-BQP",
+    "181/2026/TT-BTC",
+    "112/2026/TT-BGDĐT",
+    "111/2026/TT-BGDĐT",
+    "108/2026/TT-BGDĐT",
+    "90/2026/TT-BXD",
+    "86/2026/TT-BNNMT",
+    "85/2026/TT-BNNMT",
+    "84/2026/TT-BNNMT",
+    "83/2026/TT-BNNMT",
+    "75/2026/TT-BKHCN",
+    "82/2026/TT-BNNMT",
+    "60/2026/TT-NHNN",
+    "35/2026/TT-BNV",
+    "178/2026/TT-BTC",
+    "89/2026/TT-BXD",
+    "179/2026/TT-BTC",
+    "81/2026/TT-BNNMT",
+    "176/2026/TT-BTC",
+    "175/2026/TT-BTC",
+    "88/2026/TT-BXD",
+    "59/2026/TT-NHNN",
+    "221/2026/TT-BQP",
+    "80/2026/TT-BNNMT",
+    "29/2026/TT-BVHTTDL",
+    "14/2026/TT-BNG",
+    "424/NQ-CP",
+    "50/2026/NQ-CP",
+    "49/2026/NQ-CP",
+    "420/NQ-CP",
+    "418/NQ-CP"
+  ],
+  "alreadyInCatalog": [
+    "441/2026/NĐ-CP",
+    "180/2026/TT-BTC"
+  ],
+  "publishedCatalogCount": 102,
   "drivePending": [
     {
       "id": "nd-419-2026",
@@ -145,12 +247,15 @@
       "id": "tt-180-2026-tt-btc",
       "officialNumber": "180/2026/TT-BTC",
       "file": "/data/accounting-laws/tt-180-2026-tt-btc-1.pdf"
+    },
+    {
+      "id": "nd-448-2026",
+      "officialNumber": "448/2026/NĐ-CP",
+      "file": "/data/accounting-laws/nd-448-2026-1.pdf"
     }
   ],
   "warnings": [
-    "9 tệp PDF đã đăng website nhưng chưa lưu Google Drive — cấu hình secret GDRIVE_SERVICE_ACCOUNT_JSON, GDRIVE_FOLDER_ID để crawler tự bù"
+    "10 tệp PDF đã đăng website nhưng chưa lưu Google Drive — cấu hình secret GDRIVE_SERVICE_ACCOUNT_JSON, GDRIVE_FOLDER_ID để crawler tự bù"
   ],
-  "errors": [
-    "Nguồn bắt buộc vanban.chinhphu.vn lỗi: Luật - Pháp lệnh: Hết thời gian chờ https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=3 | Quyết định QPPL: Hết thời gian chờ https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5 | Nghị quyết của Chính phủ: Hết thời gian chờ https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1"
-  ]
+  "errors": []
 }
