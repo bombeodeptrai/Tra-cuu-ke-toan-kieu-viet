@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-25T03:55:41.022Z",
-  "lastSuccessfulScanAt": "2026-12-25T03:55:41.022Z",
+  "lastAttemptAt": "2026-12-26T03:53:31.392Z",
+  "lastSuccessfulScanAt": "2026-12-26T03:53:31.392Z",
   "result": "review_required",
-  "scanWindowStart": "2026-12-20",
+  "scanWindowStart": "2026-12-22",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-25T03:55:41.025Z",
+      "checkedAt": "2026-12-26T03:53:31.394Z",
       "ok": true,
       "listings": [
         {
@@ -30,15 +30,15 @@
           "key": "quyet-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5",
           "parsed": 50,
-          "inWindow": 3,
-          "oldest": "2026-05-22",
+          "inWindow": 2,
+          "oldest": "2026-05-26",
           "coverageComplete": true
         },
         {
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 21,
+          "inWindow": 17,
           "oldest": "2026-12-08",
           "coverageComplete": true
         },
@@ -46,32 +46,16 @@
           "key": "nghi-quyet-cp",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1",
           "parsed": 50,
-          "inWindow": 2,
+          "inWindow": 1,
           "oldest": "2026-08-19",
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 82,
+      "documentsInWindow": 81,
       "error": null
     }
   ],
-  "documentsAdded": [
-    {
-      "id": "nd-448-2026",
-      "officialNumber": "448/2026/NĐ-CP",
-      "title": "Sửa đổi, bổ sung một số điều của Nghị định số 26/2023/NĐ-CP của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan, được sửa đổi, bổ sung bởi Nghị định số 21/2025/NĐ-СР, Nghị định số 199/2025/NĐ-CP và Nghị định số 201/2026/NĐ-СР",
-      "textStatus": "ocr-review",
-      "pages": [
-        74
-      ],
-      "driveIds": [
-        null
-      ],
-      "warnings": [
-        "Tệp 1: 74/74 trang lấy chữ bằng OCR (trung bình 88.3%); trang dưới 80%: 30, 31, 44, 53, 55, 62, 64, 67, 69, 71, 73"
-      ]
-    }
-  ],
+  "documentsAdded": [],
   "documentsPendingReview": [
     {
       "officialNumber": "109/2026/QĐ-UBND",
@@ -79,7 +63,7 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220716&classid=1&typegroupid=5",
       "sourceLocator": "docid=220716",
-      "firstSeenAt": "2026-12-25T03:55:41.022Z",
+      "firstSeenAt": "2026-12-26T03:53:31.392Z",
       "reason": "Cơ quan ban hành \"UBND TP Hải Phòng\" ngoài danh sách theo dõi"
     },
     {
@@ -88,7 +72,7 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220704&classid=1&typegroupid=6",
       "sourceLocator": "docid=220704",
-      "firstSeenAt": "2026-12-25T03:55:41.022Z",
+      "firstSeenAt": "2026-12-26T03:53:31.392Z",
       "reason": "Cơ quan ban hành \"Bộ Công thương\" ngoài danh sách theo dõi"
     },
     {
@@ -97,7 +81,7 @@
       "issuedDate": "2026-12-10",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220616&classid=1&typegroupid=6",
       "sourceLocator": "docid=220616",
-      "firstSeenAt": "2026-12-25T03:55:41.022Z",
+      "firstSeenAt": "2026-12-26T03:53:31.392Z",
       "reason": "Trích yếu có \"bãi bỏ\" — cần người xác định phạm vi áp dụng"
     },
     {
@@ -136,7 +120,7 @@
     "437/2026/NĐ-CP",
     "436/2026/NĐ-CР",
     "435/2026/NĐ-CP",
-    "434/2026/NĐ-CР",
+    "58/2026/QĐ-TTg",
     "172/2026/QĐ-UBND",
     "113/2026/QĐ-UBND",
     "97/2026/QĐ-UBND",
@@ -144,13 +128,16 @@
     "56/2026/QĐ-TTg",
     "94/2026/QĐ-UBND",
     "55/2026/QĐ-TTg",
+    "65/2026/TT-BYT",
     "117/2026/TT-BGDĐT",
+    "64/2026/TT-BYT",
     "63/2026/TT-BYT",
     "184/2026/TT-BTC",
     "183/2026/TT-BTC",
     "77/2026/TT-BKHCN",
     "62/2026/TT-NHNN",
     "16/2026/TT-BNG",
+    "234/2026/TT-BQP",
     "194/2026/TT-BCA",
     "116/2026/TT-BGDĐT",
     "115/2026/TT-BGDĐT",
@@ -188,16 +175,13 @@
     "88/2026/TT-BXD",
     "59/2026/TT-NHNN",
     "221/2026/TT-BQP",
-    "80/2026/TT-BNNMT",
-    "29/2026/TT-BVHTTDL",
-    "14/2026/TT-BNG",
     "424/NQ-CP",
     "50/2026/NQ-CP",
     "49/2026/NQ-CP",
-    "420/NQ-CP",
-    "418/NQ-CP"
+    "420/NQ-CP"
   ],
   "alreadyInCatalog": [
+    "448/2026/NĐ-CP",
     "441/2026/NĐ-CP",
     "180/2026/TT-BTC"
   ],
