@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-27T03:31:39.143Z",
-  "lastSuccessfulScanAt": "2026-12-27T03:31:39.143Z",
+  "lastAttemptAt": "2026-12-28T03:57:37.579Z",
+  "lastSuccessfulScanAt": "2026-12-28T03:57:37.579Z",
   "result": "review_required",
-  "scanWindowStart": "2026-12-23",
+  "scanWindowStart": "2026-12-24",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-27T03:31:39.146Z",
+      "checkedAt": "2026-12-28T03:57:37.582Z",
       "ok": true,
       "listings": [
         {
@@ -22,8 +22,8 @@
           "key": "nghi-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=4",
           "parsed": 50,
-          "inWindow": 1,
-          "oldest": "2026-11-06",
+          "inWindow": 2,
+          "oldest": "2026-11-11",
           "coverageComplete": true
         },
         {
@@ -38,7 +38,7 @@
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 9,
+          "inWindow": 4,
           "oldest": "2026-12-08",
           "coverageComplete": true
         },
@@ -46,12 +46,12 @@
           "key": "nghi-quyet-cp",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1",
           "parsed": 50,
-          "inWindow": 1,
+          "inWindow": 0,
           "oldest": "2026-08-19",
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 79,
+      "documentsInWindow": 81,
       "error": null
     }
   ],
@@ -63,7 +63,7 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220716&classid=1&typegroupid=5",
       "sourceLocator": "docid=220716",
-      "firstSeenAt": "2026-12-27T03:31:39.143Z",
+      "firstSeenAt": "2026-12-28T03:57:37.579Z",
       "reason": "Cơ quan ban hành \"UBND TP Hải Phòng\" ngoài danh sách theo dõi"
     },
     {
@@ -72,7 +72,7 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220704&classid=1&typegroupid=6",
       "sourceLocator": "docid=220704",
-      "firstSeenAt": "2026-12-27T03:31:39.143Z",
+      "firstSeenAt": "2026-12-28T03:57:37.579Z",
       "reason": "Cơ quan ban hành \"Bộ Công thương\" ngoài danh sách theo dõi"
     },
     {
@@ -81,7 +81,7 @@
       "issuedDate": "2026-12-10",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220616&classid=1&typegroupid=6",
       "sourceLocator": "docid=220616",
-      "firstSeenAt": "2026-12-27T03:31:39.143Z",
+      "firstSeenAt": "2026-12-28T03:57:37.579Z",
       "reason": "Trích yếu có \"bãi bỏ\" — cần người xác định phạm vi áp dụng"
     },
     {
@@ -104,6 +104,8 @@
     }
   ],
   "ignoredOutOfScope": [
+    "457/2026/NĐ-CP",
+    "453/2026/NĐ-CP",
     "452/2026/NĐ-CP",
     "451/2026/NĐ-CP",
     "450/2026/NĐ-CP",
