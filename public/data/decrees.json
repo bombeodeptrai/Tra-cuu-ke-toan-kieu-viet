@@ -1865,5 +1865,29 @@
         "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/448_2026_ndcp_18122026-signed.signed.pdf"
       }
     ]
+  },
+  {
+    "id": "nq-51-2026-nq-cp",
+    "number": "51/2026/NQ-CP",
+    "decree_number": "51/2026/NQ-CP",
+    "title": "Về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế",
+    "category": "nghi-quyet",
+    "issued_date": "2026-12-25",
+    "effective_date": "2026-12-25",
+    "status": "active",
+    "text_status": "ocr-review",
+    "text_status_note": "Tự động nhập từ vanban.chinhphu.vn. Toàn văn tạo tự động bằng OCR tiếng Việt từ PDF gốc (văn bản chính 8/8 trang; văn bản chính: 8 trang OCR, trung bình 93.1%). Chưa có người đối chiếu — số liệu, điều khoản và dấu có thể sai; luôn đối chiếu PDF gốc trước khi viện dẫn. Trạng thái hiệu lực lấy theo ngày có hiệu lực tại nguồn chính thức; chưa rà soát văn bản sửa đổi/thay thế. Bản lưu Google Drive: đang chờ (chưa cấu hình secret Drive).",
+    "summary": "Trích yếu theo nguồn chính thức: Về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế",
+    "content_url": "/data/content/nq-51-2026-nq-cp.md",
+    "pdf_url": "/data/accounting-laws/nq-51-2026-nq-cp-1.pdf",
+    "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220882&classid=509",
+    "free_download_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220882&classid=509",
+    "pdf_attachments": [
+      {
+        "label": "51/2026/NQ-CP — PDF gốc",
+        "pdf_url": "/data/accounting-laws/nq-51-2026-nq-cp-1.pdf",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/51_2026_nq-cp_25122026-signed.signed.pdf"
+      }
+    ]
   }
 ]

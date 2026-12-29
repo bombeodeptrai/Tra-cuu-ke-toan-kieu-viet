@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-29",
   "documents": [
     {
       "id": "vbhn-04-2026-lamsan",
@@ -1773,6 +1773,41 @@
         "sourceLocator": "docid=220805",
         "issuer": "Chính phủ",
         "documentType": "Nghị định"
+      }
+    },
+    {
+      "id": "nq-51-2026-nq-cp",
+      "number": "51/2026/NQ-CP",
+      "title": "Về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế",
+      "source": "https://vanban.chinhphu.vn/?pageid=27160&docid=220882&classid=509",
+      "acquiredAt": "2026-12-29T05:20:05.208Z",
+      "files": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/51_2026_nq-cp_25122026-signed.signed.pdf",
+          "localUrl": "/data/accounting-laws/nq-51-2026-nq-cp-1.pdf",
+          "textUrl": "/data/accounting-laws/nq-51-2026-nq-cp-1.json",
+          "bytes": 3550872,
+          "sha256": "027551ea8b52863baa164391a571f585310e9256ec19351ed89b5c5950d07fc4",
+          "pages": 8,
+          "emptyPages": [],
+          "driveUrl": null,
+          "driveId": null,
+          "driveReadbackBytes": null,
+          "driveHashVerified": false,
+          "drivePending": true,
+          "lowConfidencePages": [],
+          "ocrPages": 8,
+          "meanOcrConfidence": 93.1
+        }
+      ],
+      "layoutVerified": false,
+      "status": "extracted-all-pages",
+      "ingest": {
+        "by": "legal-crawler",
+        "sourceId": "vanban.chinhphu.vn",
+        "sourceLocator": "docid=220882",
+        "issuer": "Chính phủ",
+        "documentType": "Nghị quyết"
       }
     }
   ]
