@@ -1891,5 +1891,53 @@ export const INITIAL_DECREES: Decree[] = [
         "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/51_2026_nq-cp_25122026-signed.signed.pdf"
       }
     ]
+  },
+  {
+    "id": "tt-192-2026-tt-btc",
+    "number": "192/2026/TT-BTC",
+    "decree_number": "192/2026/TT-BTC",
+    "title": "Quy định thủ tục thu, nộp, bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh",
+    "category": "thong-tu",
+    "issued_date": "2026-12-25",
+    "effective_date": "2027-02-07",
+    "status": "upcoming",
+    "text_status": "ocr-review",
+    "text_status_note": "Tự động nhập từ vanban.chinhphu.vn. Toàn văn tạo tự động bằng OCR tiếng Việt từ PDF gốc (văn bản chính 40/40 trang; văn bản chính: 40 trang OCR, trung bình 92%, dưới 80% ở trang 36, 37). Chưa có người đối chiếu — số liệu, điều khoản và dấu có thể sai; luôn đối chiếu PDF gốc trước khi viện dẫn. Trạng thái hiệu lực lấy theo ngày có hiệu lực tại nguồn chính thức; chưa rà soát văn bản sửa đổi/thay thế. Bản lưu Google Drive: đang chờ (chưa cấu hình secret Drive).",
+    "summary": "Trích yếu theo nguồn chính thức: Quy định thủ tục thu, nộp, bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh",
+    "content_url": "/data/content/tt-192-2026-tt-btc.md",
+    "pdf_url": "/data/accounting-laws/tt-192-2026-tt-btc-1.pdf",
+    "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220954&classid=1&typegroupid=6",
+    "free_download_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220954&classid=1&typegroupid=6",
+    "pdf_attachments": [
+      {
+        "label": "192/2026/TT-BTC — PDF gốc",
+        "pdf_url": "/data/accounting-laws/tt-192-2026-tt-btc-1.pdf",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/192-btc.signed.pdf"
+      }
+    ]
+  },
+  {
+    "id": "tt-190-2026-tt-btc",
+    "number": "190/2026/TT-BTC",
+    "decree_number": "190/2026/TT-BTC",
+    "title": "Quy định về đình chỉ, hủy bỏ tư cách được chấp thuận, báo cáo minh bạch và trách nhiệm của các đơn vị thuộc Bộ Tài chính thực hiện việc tiếp nhận hồ sơ, xem xét, chấp thuận kiểm toán viên hành nghề, tổ chức kiểm toán được thực hiện kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng",
+    "category": "thong-tu",
+    "issued_date": "2026-12-25",
+    "effective_date": "2027-03-01",
+    "status": "upcoming",
+    "text_status": "ocr-review",
+    "text_status_note": "Tự động nhập từ vanban.chinhphu.vn. Toàn văn tạo tự động bằng OCR tiếng Việt từ PDF gốc (văn bản chính 6/6 trang; văn bản chính: 6 trang OCR, trung bình 93.5%). Chưa có người đối chiếu — số liệu, điều khoản và dấu có thể sai; luôn đối chiếu PDF gốc trước khi viện dẫn. Trạng thái hiệu lực lấy theo ngày có hiệu lực tại nguồn chính thức; chưa rà soát văn bản sửa đổi/thay thế. Bản lưu Google Drive: đang chờ (chưa cấu hình secret Drive).",
+    "summary": "Trích yếu theo nguồn chính thức: Quy định về đình chỉ, hủy bỏ tư cách được chấp thuận, báo cáo minh bạch và trách nhiệm của các đơn vị thuộc Bộ Tài chính thực hiện việc tiếp nhận hồ sơ, xem xét, chấp thuận kiểm toán viên hành nghề, tổ chức kiểm toán được thực hiện kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng",
+    "content_url": "/data/content/tt-190-2026-tt-btc.md",
+    "pdf_url": "/data/accounting-laws/tt-190-2026-tt-btc-1.pdf",
+    "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220953&classid=1&typegroupid=6",
+    "free_download_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220953&classid=1&typegroupid=6",
+    "pdf_attachments": [
+      {
+        "label": "190/2026/TT-BTC — PDF gốc",
+        "pdf_url": "/data/accounting-laws/tt-190-2026-tt-btc-1.pdf",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/190-btc.signed.pdf"
+      }
+    ]
   }
 ];

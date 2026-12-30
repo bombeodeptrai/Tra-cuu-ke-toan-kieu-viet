@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "documents": [
     {
       "id": "vbhn-04-2026-lamsan",
@@ -1808,6 +1808,79 @@
         "sourceLocator": "docid=220882",
         "issuer": "Chính phủ",
         "documentType": "Nghị quyết"
+      }
+    },
+    {
+      "id": "tt-192-2026-tt-btc",
+      "number": "192/2026/TT-BTC",
+      "title": "Quy định thủ tục thu, nộp, bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh",
+      "source": "https://vanban.chinhphu.vn/?pageid=27160&docid=220954&classid=1&typegroupid=6",
+      "acquiredAt": "2026-12-30T04:14:12.470Z",
+      "files": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/192-btc.signed.pdf",
+          "localUrl": "/data/accounting-laws/tt-192-2026-tt-btc-1.pdf",
+          "textUrl": "/data/accounting-laws/tt-192-2026-tt-btc-1.json",
+          "bytes": 17092028,
+          "sha256": "08bdb5d8f379b973bd26e99bcaefd012dbb31fdfb74c8e85770ab636db0216ef",
+          "pages": 40,
+          "emptyPages": [],
+          "driveUrl": null,
+          "driveId": null,
+          "driveReadbackBytes": null,
+          "driveHashVerified": false,
+          "drivePending": true,
+          "lowConfidencePages": [
+            36,
+            37
+          ],
+          "ocrPages": 40,
+          "meanOcrConfidence": 92
+        }
+      ],
+      "layoutVerified": false,
+      "status": "extracted-all-pages",
+      "ingest": {
+        "by": "legal-crawler",
+        "sourceId": "vanban.chinhphu.vn",
+        "sourceLocator": "docid=220954",
+        "issuer": "Bộ Tài chính",
+        "documentType": "Thông tư"
+      }
+    },
+    {
+      "id": "tt-190-2026-tt-btc",
+      "number": "190/2026/TT-BTC",
+      "title": "Quy định về đình chỉ, hủy bỏ tư cách được chấp thuận, báo cáo minh bạch và trách nhiệm của các đơn vị thuộc Bộ Tài chính thực hiện việc tiếp nhận hồ sơ, xem xét, chấp thuận kiểm toán viên hành nghề, tổ chức kiểm toán được thực hiện kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng",
+      "source": "https://vanban.chinhphu.vn/?pageid=27160&docid=220953&classid=1&typegroupid=6",
+      "acquiredAt": "2026-12-30T04:14:12.470Z",
+      "files": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/190-btc.signed.pdf",
+          "localUrl": "/data/accounting-laws/tt-190-2026-tt-btc-1.pdf",
+          "textUrl": "/data/accounting-laws/tt-190-2026-tt-btc-1.json",
+          "bytes": 2019874,
+          "sha256": "9cf891b3f2c57a7f1603e79757b485908baee0a55be374c7cf94419e177f6e45",
+          "pages": 6,
+          "emptyPages": [],
+          "driveUrl": null,
+          "driveId": null,
+          "driveReadbackBytes": null,
+          "driveHashVerified": false,
+          "drivePending": true,
+          "lowConfidencePages": [],
+          "ocrPages": 6,
+          "meanOcrConfidence": 93.5
+        }
+      ],
+      "layoutVerified": false,
+      "status": "extracted-all-pages",
+      "ingest": {
+        "by": "legal-crawler",
+        "sourceId": "vanban.chinhphu.vn",
+        "sourceLocator": "docid=220953",
+        "issuer": "Bộ Tài chính",
+        "documentType": "Thông tư"
       }
     }
   ]
