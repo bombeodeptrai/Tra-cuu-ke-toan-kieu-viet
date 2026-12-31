@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-30T04:14:12.470Z",
-  "lastSuccessfulScanAt": "2026-12-30T04:14:12.470Z",
+  "lastAttemptAt": "2026-12-31T04:24:56.251Z",
+  "lastSuccessfulScanAt": "2026-12-31T04:24:56.251Z",
   "result": "review_required",
-  "scanWindowStart": "2026-12-26",
+  "scanWindowStart": "2026-12-27",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-30T04:14:12.474Z",
+      "checkedAt": "2026-12-31T04:24:56.254Z",
       "ok": true,
       "listings": [
         {
@@ -22,71 +22,40 @@
           "key": "nghi-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=4",
           "parsed": 50,
-          "inWindow": 3,
-          "oldest": "2026-11-13",
+          "inWindow": 6,
+          "oldest": "2026-11-17",
           "coverageComplete": true
         },
         {
           "key": "quyet-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5",
           "parsed": 50,
-          "inWindow": 0,
-          "oldest": "2026-05-29",
+          "inWindow": 2,
+          "oldest": "2026-06-04",
           "coverageComplete": true
         },
         {
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 8,
-          "oldest": "2026-12-18",
+          "inWindow": 19,
+          "oldest": "2026-12-21",
           "coverageComplete": true
         },
         {
           "key": "nghi-quyet-cp",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1",
           "parsed": 50,
-          "inWindow": 2,
+          "inWindow": 1,
           "oldest": "2026-08-25",
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 89,
+      "documentsInWindow": 94,
       "error": null
     }
   ],
-  "documentsAdded": [
-    {
-      "id": "tt-192-2026-tt-btc",
-      "officialNumber": "192/2026/TT-BTC",
-      "title": "Quy định thủ tục thu, nộp, bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh",
-      "textStatus": "ocr-review",
-      "pages": [
-        40
-      ],
-      "driveIds": [
-        null
-      ],
-      "warnings": [
-        "Tệp 1: 40/40 trang lấy chữ bằng OCR (trung bình 92%); trang dưới 80%: 36, 37"
-      ]
-    },
-    {
-      "id": "tt-190-2026-tt-btc",
-      "officialNumber": "190/2026/TT-BTC",
-      "title": "Quy định về đình chỉ, hủy bỏ tư cách được chấp thuận, báo cáo minh bạch và trách nhiệm của các đơn vị thuộc Bộ Tài chính thực hiện việc tiếp nhận hồ sơ, xem xét, chấp thuận kiểm toán viên hành nghề, tổ chức kiểm toán được thực hiện kiểm toán báo cáo tài chính của đơn vị có lợi ích công chúng",
-      "textStatus": "ocr-review",
-      "pages": [
-        6
-      ],
-      "driveIds": [
-        null
-      ],
-      "warnings": [
-        "Tệp 1: 6/6 trang lấy chữ bằng OCR (trung bình 93.5%)"
-      ]
-    }
-  ],
+  "documentsAdded": [],
   "documentsPendingReview": [
     {
       "officialNumber": "454/2026/NĐ-CР",
@@ -94,7 +63,7 @@
       "issuedDate": "2026-12-25",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220918&classid=1&typegroupid=4",
       "sourceLocator": "docid=220918",
-      "firstSeenAt": "2026-12-30T04:14:12.470Z",
+      "firstSeenAt": "2026-12-31T04:24:56.251Z",
       "reason": "Số hiệu \"454/2026/NĐ-CР\" không theo mẫu số/năm/ký hiệu — cần nhập thủ công"
     },
     {
@@ -103,7 +72,7 @@
       "issuedDate": "2026-12-20",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220937&classid=1&typegroupid=5",
       "sourceLocator": "docid=220937",
-      "firstSeenAt": "2026-12-30T04:14:12.470Z",
+      "firstSeenAt": "2026-12-31T04:24:56.251Z",
       "reason": "Cơ quan ban hành \"UBND Tỉnh Phú Thọ\" ngoài danh sách theo dõi"
     },
     {
@@ -112,7 +81,7 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220716&classid=1&typegroupid=5",
       "sourceLocator": "docid=220716",
-      "firstSeenAt": "2026-12-30T04:14:12.470Z",
+      "firstSeenAt": "2026-12-31T04:24:56.251Z",
       "reason": "Cơ quan ban hành \"UBND TP Hải Phòng\" ngoài danh sách theo dõi"
     },
     {
@@ -121,7 +90,7 @@
       "issuedDate": "2026-12-29",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220948&classid=1&typegroupid=6",
       "sourceLocator": "docid=220948",
-      "firstSeenAt": "2026-12-30T04:14:12.470Z",
+      "firstSeenAt": "2026-12-31T04:24:56.251Z",
       "reason": "Tệp 1 (https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/37-bnv.signed.pdf): Không thấy số hiệu 37/2026/TT-BNV trong 2 trang đầu của PDF",
       "reviewFiles": [
         {
@@ -175,8 +144,11 @@
     }
   ],
   "ignoredOutOfScope": [
+    "464/2026/NĐ-CР",
+    "463/2026/NĐ-CР",
     "461/2026/NĐ-CР",
     "460/2026/NĐ-CP",
+    "459/2026/NĐ-CР",
     "458/2026/NĐ-CР",
     "457/2026/NĐ-CP",
     "456/2026/NĐ-CР",
@@ -194,6 +166,8 @@
     "442/2026/NĐ-CP",
     "440/2026/NĐ-CP",
     "439/2026/NĐ-CP",
+    "181/2026/QĐ-UBND",
+    "118/2026/QĐ-UBND",
     "106/2026/QĐ-UBND",
     "58/2026/QĐ-TTg",
     "172/2026/QĐ-UBND",
@@ -203,14 +177,27 @@
     "56/2026/QĐ-TTg",
     "94/2026/QĐ-UBND",
     "55/2026/QĐ-TTg",
+    "94/2026/TT-BNNMT",
+    "88/2026/TT-BCT",
+    "70/2026/TT-BYT",
+    "69/2026/TT-BYT",
+    "43/2026/TT-BNV",
+    "42/2026/TT-BNV",
+    "197/2026/TT-BTC",
     "194/2026/TT-BTC",
+    "122/2026/TT-BGDĐT",
+    "121/2026/TT-BGDĐT",
+    "120/2026/TT-BGDĐT",
+    "119/2026/TT-BGDĐT",
     "36/2026/TT-BNV",
+    "24/2026/TT-BTP",
     "193/2026/TT-BTC",
     "83/2026/TT-BCT",
     "68/2026/TT-BYT",
     "67/2026/TT-BYT",
     "82/2026/TT-BCT",
     "189/2026/TT-BTC",
+    "188/2026/TT-BTC",
     "187/2026/TT-BTC",
     "186/2026/TT-BTC",
     "92/2026/TT-BXD",
@@ -237,18 +224,6 @@
     "91/2026/TT-BXD",
     "76/2026/TT-BKHCN",
     "182/2026/TT-BTC",
-    "89/2026/TT-BNNMT",
-    "88/2026/TT-BNNMT",
-    "87/2026/TT-BNNMT",
-    "61/2026/TT-NHNN",
-    "15/2026/TT-BNG",
-    "22/2026/TT-BTP",
-    "231/2026/TT-BQP",
-    "181/2026/TT-BTC",
-    "112/2026/TT-BGDĐT",
-    "111/2026/TT-BGDĐT",
-    "108/2026/TT-BGDĐT",
-    "90/2026/TT-BXD",
     "52/2026/NQ-CP",
     "429/NQ-CP",
     "424/NQ-CP",
@@ -258,7 +233,8 @@
   "alreadyInCatalog": [
     "448/2026/NĐ-CP",
     "441/2026/NĐ-CP",
-    "180/2026/TT-BTC",
+    "192/2026/TT-BTC",
+    "190/2026/TT-BTC",
     "51/2026/NQ-CP"
   ],
   "publishedCatalogCount": 105,
