@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-31T04:24:56.251Z",
-  "lastSuccessfulScanAt": "2026-12-31T04:24:56.251Z",
+  "lastAttemptAt": "2027-01-01T04:42:31.055Z",
+  "lastSuccessfulScanAt": "2027-01-01T04:42:31.055Z",
   "result": "review_required",
-  "scanWindowStart": "2026-12-27",
+  "scanWindowStart": "2026-12-28",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-31T04:24:56.254Z",
+      "checkedAt": "2027-01-01T04:42:31.056Z",
       "ok": true,
       "listings": [
         {
@@ -22,40 +22,56 @@
           "key": "nghi-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=4",
           "parsed": 50,
-          "inWindow": 6,
-          "oldest": "2026-11-17",
+          "inWindow": 9,
+          "oldest": "2026-11-20",
           "coverageComplete": true
         },
         {
           "key": "quyet-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5",
           "parsed": 50,
-          "inWindow": 2,
-          "oldest": "2026-06-04",
+          "inWindow": 6,
+          "oldest": "2026-06-15",
           "coverageComplete": true
         },
         {
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 19,
-          "oldest": "2026-12-21",
+          "inWindow": 29,
+          "oldest": "2026-12-23",
           "coverageComplete": true
         },
         {
           "key": "nghi-quyet-cp",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1",
           "parsed": 50,
-          "inWindow": 1,
-          "oldest": "2026-08-25",
+          "inWindow": 5,
+          "oldest": "2026-09-04",
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 94,
+      "documentsInWindow": 106,
       "error": null
     }
   ],
-  "documentsAdded": [],
+  "documentsAdded": [
+    {
+      "id": "nq-54-2026-nq-cp",
+      "officialNumber": "54/2026/NQ-CP",
+      "title": "Về việc kéo dài thời hạn áp dụng thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường đối với mặt hàng xăng, dầu, nguyên liệu sản xuất xăng, dầu và nhiên liệu bay",
+      "textStatus": "ocr-review",
+      "pages": [
+        2
+      ],
+      "driveIds": [
+        null
+      ],
+      "warnings": [
+        "Tệp 1: 2/2 trang lấy chữ bằng OCR (trung bình 88.5%)"
+      ]
+    }
+  ],
   "documentsPendingReview": [
     {
       "officialNumber": "454/2026/NĐ-CР",
@@ -63,7 +79,7 @@
       "issuedDate": "2026-12-25",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220918&classid=1&typegroupid=4",
       "sourceLocator": "docid=220918",
-      "firstSeenAt": "2026-12-31T04:24:56.251Z",
+      "firstSeenAt": "2027-01-01T04:42:31.055Z",
       "reason": "Số hiệu \"454/2026/NĐ-CР\" không theo mẫu số/năm/ký hiệu — cần nhập thủ công"
     },
     {
@@ -72,7 +88,7 @@
       "issuedDate": "2026-12-20",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220937&classid=1&typegroupid=5",
       "sourceLocator": "docid=220937",
-      "firstSeenAt": "2026-12-31T04:24:56.251Z",
+      "firstSeenAt": "2027-01-01T04:42:31.055Z",
       "reason": "Cơ quan ban hành \"UBND Tỉnh Phú Thọ\" ngoài danh sách theo dõi"
     },
     {
@@ -81,7 +97,7 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220716&classid=1&typegroupid=5",
       "sourceLocator": "docid=220716",
-      "firstSeenAt": "2026-12-31T04:24:56.251Z",
+      "firstSeenAt": "2027-01-01T04:42:31.055Z",
       "reason": "Cơ quan ban hành \"UBND TP Hải Phòng\" ngoài danh sách theo dõi"
     },
     {
@@ -90,7 +106,7 @@
       "issuedDate": "2026-12-29",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220948&classid=1&typegroupid=6",
       "sourceLocator": "docid=220948",
-      "firstSeenAt": "2026-12-31T04:24:56.251Z",
+      "firstSeenAt": "2027-01-01T04:42:31.055Z",
       "reason": "Tệp 1 (https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/37-bnv.signed.pdf): Không thấy số hiệu 37/2026/TT-BNV trong 2 trang đầu của PDF",
       "reviewFiles": [
         {
@@ -144,6 +160,9 @@
     }
   ],
   "ignoredOutOfScope": [
+    "468/2026/NĐ-CР",
+    "466/2026/NĐ-CР",
+    "465/2026/NĐ-CР",
     "464/2026/NĐ-CР",
     "463/2026/NĐ-CР",
     "461/2026/NĐ-CР",
@@ -166,8 +185,12 @@
     "442/2026/NĐ-CP",
     "440/2026/NĐ-CP",
     "439/2026/NĐ-CP",
+    "188/2026/QĐ-UBND",
     "181/2026/QĐ-UBND",
     "118/2026/QĐ-UBND",
+    "60/2026/QĐ-TTg",
+    "59/2026/QĐ-TTg",
+    "103/2026/QĐ-UBND",
     "106/2026/QĐ-UBND",
     "58/2026/QĐ-TTg",
     "172/2026/QĐ-UBND",
@@ -177,21 +200,31 @@
     "56/2026/QĐ-TTg",
     "94/2026/QĐ-UBND",
     "55/2026/QĐ-TTg",
+    "203/2026/TT-BTC",
     "94/2026/TT-BNNMT",
     "88/2026/TT-BCT",
     "70/2026/TT-BYT",
     "69/2026/TT-BYT",
+    "67/2026/TT-NHNN",
     "43/2026/TT-BNV",
     "42/2026/TT-BNV",
+    "41/2026/TT-BNV",
+    "40/2026/TT-BNV",
+    "39/2026/TT-BNV",
+    "38/2026/TT-BNV",
     "197/2026/TT-BTC",
+    "195/2026/TT-BTC",
     "194/2026/TT-BTC",
     "122/2026/TT-BGDĐT",
     "121/2026/TT-BGDĐT",
     "120/2026/TT-BGDĐT",
     "119/2026/TT-BGDĐT",
+    "92/2026/TT-BNNMT",
+    "65/2026/TT-NHNN",
     "36/2026/TT-BNV",
     "24/2026/TT-BTP",
     "193/2026/TT-BTC",
+    "98/2026/TT-BXD",
     "83/2026/TT-BCT",
     "68/2026/TT-BYT",
     "67/2026/TT-BYT",
@@ -214,16 +247,10 @@
     "183/2026/TT-BTC",
     "77/2026/TT-BKHCN",
     "62/2026/TT-NHNN",
-    "16/2026/TT-BNG",
-    "234/2026/TT-BQP",
-    "194/2026/TT-BCA",
-    "116/2026/TT-BGDĐT",
-    "115/2026/TT-BGDĐT",
-    "114/2026/TT-BGDĐT",
-    "113/2026/TT-BGDĐT",
-    "91/2026/TT-BXD",
-    "76/2026/TT-BKHCN",
-    "182/2026/TT-BTC",
+    "66.27/2026/NQ-CP",
+    "433/NQ-CP",
+    "432/NQ-CP",
+    "53/2026/NQ-CP",
     "52/2026/NQ-CP",
     "429/NQ-CP",
     "424/NQ-CP",
@@ -237,7 +264,7 @@
     "190/2026/TT-BTC",
     "51/2026/NQ-CP"
   ],
-  "publishedCatalogCount": 105,
+  "publishedCatalogCount": 106,
   "drivePending": [
     {
       "id": "nd-419-2026",
@@ -303,10 +330,15 @@
       "id": "tt-190-2026-tt-btc",
       "officialNumber": "190/2026/TT-BTC",
       "file": "/data/accounting-laws/tt-190-2026-tt-btc-1.pdf"
+    },
+    {
+      "id": "nq-54-2026-nq-cp",
+      "officialNumber": "54/2026/NQ-CP",
+      "file": "/data/accounting-laws/nq-54-2026-nq-cp-1.pdf"
     }
   ],
   "warnings": [
-    "13 tệp PDF đã đăng website nhưng chưa lưu Google Drive — cấu hình secret GDRIVE_SERVICE_ACCOUNT_JSON, GDRIVE_FOLDER_ID để crawler tự bù"
+    "14 tệp PDF đã đăng website nhưng chưa lưu Google Drive — cấu hình secret GDRIVE_SERVICE_ACCOUNT_JSON, GDRIVE_FOLDER_ID để crawler tự bù"
   ],
   "errors": []
 }
