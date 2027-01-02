@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "documents": [
     {
       "id": "vbhn-04-2026-lamsan",
@@ -1916,6 +1916,40 @@
         "sourceLocator": "docid=221009",
         "issuer": "Chính phủ",
         "documentType": "Nghị quyết"
+      }
+    },
+    {
+      "id": "tt-37-2026-tt-bnv",
+      "number": "37/2026/TT-BNV",
+      "title": "Sửa đổi, bổ sung một số điều của Thông tư số 10/2020/TT-BLĐTBXH ngày 12 tháng 11 năm 2020 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về nội dung của hợp đồng lao động, Hội đồng thương lượng tập thể và nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản, nuôi con",
+      "source": "https://vanban.chinhphu.vn/?pageid=27160&docid=220948&classid=1&typegroupid=6",
+      "acquiredAt": "2027-01-02T04:07:46.020Z",
+      "files": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/37-bnv.signed.pdf",
+          "localUrl": "/data/accounting-laws/tt-37-2026-tt-bnv-1.pdf",
+          "textUrl": "/data/accounting-laws/tt-37-2026-tt-bnv-1.json",
+          "bytes": 844945,
+          "sha256": "ac39f7a6fa5d67f673e2015622a1ac58f54bd5cd28e09e282d388bdd1bf2a4e0",
+          "pages": 3,
+          "emptyPages": [],
+          "driveUrl": null,
+          "driveId": null,
+          "driveReadbackBytes": null,
+          "driveHashVerified": false,
+          "drivePending": true,
+          "lowConfidencePages": [],
+          "ocrPages": 0
+        }
+      ],
+      "layoutVerified": false,
+      "status": "extracted-all-pages",
+      "ingest": {
+        "by": "legal-crawler",
+        "sourceId": "vanban.chinhphu.vn",
+        "sourceLocator": "docid=220948",
+        "issuer": "Bộ Nội vụ",
+        "documentType": "Thông tư"
       }
     }
   ]

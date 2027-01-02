@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2027-01-01T04:42:31.055Z",
-  "lastSuccessfulScanAt": "2027-01-01T04:42:31.055Z",
+  "lastAttemptAt": "2027-01-02T04:07:46.020Z",
+  "lastSuccessfulScanAt": "2027-01-02T04:07:46.020Z",
   "result": "review_required",
-  "scanWindowStart": "2026-12-28",
+  "scanWindowStart": "2026-12-29",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2027-01-01T04:42:31.056Z",
+      "checkedAt": "2027-01-02T04:07:46.022Z",
       "ok": true,
       "listings": [
         {
@@ -22,7 +22,7 @@
           "key": "nghi-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=4",
           "parsed": 50,
-          "inWindow": 9,
+          "inWindow": 6,
           "oldest": "2026-11-20",
           "coverageComplete": true
         },
@@ -30,7 +30,7 @@
           "key": "quyet-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=5",
           "parsed": 50,
-          "inWindow": 6,
+          "inWindow": 5,
           "oldest": "2026-06-15",
           "coverageComplete": true
         },
@@ -38,7 +38,7 @@
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 29,
+          "inWindow": 24,
           "oldest": "2026-12-23",
           "coverageComplete": true
         },
@@ -51,24 +51,24 @@
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 106,
+      "documentsInWindow": 103,
       "error": null
     }
   ],
   "documentsAdded": [
     {
-      "id": "nq-54-2026-nq-cp",
-      "officialNumber": "54/2026/NQ-CP",
-      "title": "Về việc kéo dài thời hạn áp dụng thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường đối với mặt hàng xăng, dầu, nguyên liệu sản xuất xăng, dầu và nhiên liệu bay",
-      "textStatus": "ocr-review",
+      "id": "tt-37-2026-tt-bnv",
+      "officialNumber": "37/2026/TT-BNV",
+      "title": "Sửa đổi, bổ sung một số điều của Thông tư số 10/2020/TT-BLĐTBXH ngày 12 tháng 11 năm 2020 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về nội dung của hợp đồng lao động, Hội đồng thương lượng tập thể và nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản, nuôi con",
+      "textStatus": "pdf-text-available",
       "pages": [
-        2
+        3
       ],
       "driveIds": [
         null
       ],
       "warnings": [
-        "Tệp 1: 2/2 trang lấy chữ bằng OCR (trung bình 88.5%)"
+        "Tệp 1: Số hiệu được xác nhận bằng OCR trang 1 (lớp chữ PDF không chứa số hiệu)"
       ]
     }
   ],
@@ -79,7 +79,7 @@
       "issuedDate": "2026-12-25",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220918&classid=1&typegroupid=4",
       "sourceLocator": "docid=220918",
-      "firstSeenAt": "2027-01-01T04:42:31.055Z",
+      "firstSeenAt": "2027-01-02T04:07:46.020Z",
       "reason": "Số hiệu \"454/2026/NĐ-CР\" không theo mẫu số/năm/ký hiệu — cần nhập thủ công"
     },
     {
@@ -88,7 +88,7 @@
       "issuedDate": "2026-12-20",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220937&classid=1&typegroupid=5",
       "sourceLocator": "docid=220937",
-      "firstSeenAt": "2027-01-01T04:42:31.055Z",
+      "firstSeenAt": "2027-01-02T04:07:46.020Z",
       "reason": "Cơ quan ban hành \"UBND Tỉnh Phú Thọ\" ngoài danh sách theo dõi"
     },
     {
@@ -97,30 +97,8 @@
       "issuedDate": "2026-12-15",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220716&classid=1&typegroupid=5",
       "sourceLocator": "docid=220716",
-      "firstSeenAt": "2027-01-01T04:42:31.055Z",
+      "firstSeenAt": "2027-01-02T04:07:46.020Z",
       "reason": "Cơ quan ban hành \"UBND TP Hải Phòng\" ngoài danh sách theo dõi"
-    },
-    {
-      "officialNumber": "37/2026/TT-BNV",
-      "title": "Sửa đổi, bổ sung một số điều của Thông tư số 10/2020/TT-BLĐTBXH ngày 12 tháng 11 năm 2020 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về nội dung của hợp đồng lao động, Hội đồng thương lượng tập thể và nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản, nuôi con",
-      "issuedDate": "2026-12-29",
-      "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220948&classid=1&typegroupid=6",
-      "sourceLocator": "docid=220948",
-      "firstSeenAt": "2027-01-01T04:42:31.055Z",
-      "reason": "Tệp 1 (https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/37-bnv.signed.pdf): Không thấy số hiệu 37/2026/TT-BNV trong 2 trang đầu của PDF",
-      "reviewFiles": [
-        {
-          "file": 1,
-          "sourcePdfUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/37-bnv.signed.pdf",
-          "driveUrl": null,
-          "driveHashVerified": false,
-          "bytes": 844945,
-          "sha256": "ac39f7a6fa5d67f673e2015622a1ac58f54bd5cd28e09e282d388bdd1bf2a4e0",
-          "pageCount": 3,
-          "ocrPageCount": 0,
-          "lowConfidencePages": []
-        }
-      ]
     },
     {
       "officialNumber": "81/2026/TT-BCT",
@@ -184,7 +162,6 @@
     "443/2026/NĐ-CP",
     "442/2026/NĐ-CP",
     "440/2026/NĐ-CP",
-    "439/2026/NĐ-CP",
     "188/2026/QĐ-UBND",
     "181/2026/QĐ-UBND",
     "118/2026/QĐ-UBND",
@@ -198,8 +175,6 @@
     "97/2026/QĐ-UBND",
     "57/2026/QĐ-TTg",
     "56/2026/QĐ-TTg",
-    "94/2026/QĐ-UBND",
-    "55/2026/QĐ-TTg",
     "203/2026/TT-BTC",
     "94/2026/TT-BNNMT",
     "88/2026/TT-BCT",
@@ -262,9 +237,10 @@
     "441/2026/NĐ-CP",
     "192/2026/TT-BTC",
     "190/2026/TT-BTC",
+    "54/2026/NQ-CP",
     "51/2026/NQ-CP"
   ],
-  "publishedCatalogCount": 106,
+  "publishedCatalogCount": 107,
   "drivePending": [
     {
       "id": "nd-419-2026",
@@ -335,10 +311,15 @@
       "id": "nq-54-2026-nq-cp",
       "officialNumber": "54/2026/NQ-CP",
       "file": "/data/accounting-laws/nq-54-2026-nq-cp-1.pdf"
+    },
+    {
+      "id": "tt-37-2026-tt-bnv",
+      "officialNumber": "37/2026/TT-BNV",
+      "file": "/data/accounting-laws/tt-37-2026-tt-bnv-1.pdf"
     }
   ],
   "warnings": [
-    "14 tệp PDF đã đăng website nhưng chưa lưu Google Drive — cấu hình secret GDRIVE_SERVICE_ACCOUNT_JSON, GDRIVE_FOLDER_ID để crawler tự bù"
+    "15 tệp PDF đã đăng website nhưng chưa lưu Google Drive — cấu hình secret GDRIVE_SERVICE_ACCOUNT_JSON, GDRIVE_FOLDER_ID để crawler tự bù"
   ],
   "errors": []
 }
